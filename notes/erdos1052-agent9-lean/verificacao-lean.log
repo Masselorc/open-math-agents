@@ -1,0 +1,58 @@
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+external/MatrixMortality/PrimitiveDivisor.lean: OK
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+MatrixMortality.PrimitiveDivisor EXIT=0
+'R32AgentNineCandidate.cast_small_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.neg_one_pow_of_odd_mod' depends on axioms: [propext, Quot.sound]
+'R32AgentNineCandidate.half_order_of_odd_neg_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+HalfOrder EXIT=0
+'R32AgentNineCandidate.twoLarge_of_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.large_composite_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+LargeDivisors EXIT=0
+'R32AgentNineCandidate.square_quotient_one_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.chain_unit_prefix' depends on axioms: [propext, Quot.sound]
+'R32AgentNineCandidate.chain_unit_scale' depends on axioms: [propext, Quot.sound]
+'R32AgentNineCandidate.quotient_mod_fixed_supplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.literal_square_cut_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+LiteralSquareCut EXIT=0
+'R32AgentNineCandidate.factor_odd_mod_two' depends on axioms: [propext, Quot.sound]
+'R32AgentNineCandidate.binary_plus_dvd_of_odd_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.coveredByTwo_of_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.binary_plus_mod_four' depends on axioms: [propext, Quot.sound]
+'R32AgentNineCandidate.mixed_small_factor_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.fixed_prime_not_in_large_prime_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+LiteralSeedGlue EXIT=0
+'R32AgentNineCandidate.semiperiod_of_prime_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.prime_divisor_recovered_at_semiperiod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.square_no_small_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.square_fixed_cofactor_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.mixed_small_prime_in_first_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.product_of_distinct_primes_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.mixed_factor_guard_from_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+LiteralFactorRecovery EXIT=0
+'R32AgentNineCandidate.square_literal_factors_from_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+SquareFactorRecovery EXIT=0
+'R32AgentNineCandidate.prime_of_sufficiently_large_literal_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R32AgentNineCandidate.eventually_prime_of_literal_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.fixed_cofactor_one_of_eventually_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+SequenceAssembly EXIT=0
+'R32AgentNineCandidate.mixed_three_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.square_three_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.prime_of_powered_source_with_primitive_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'R32AgentNineCandidate.small_support_of_roster' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.source_exponents_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.powered_source_family_conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PoweredSourceAssembly EXIT=0
+'MatrixMortality.exists_primitivePrimeDivisor_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.primitiveWitness_of_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R32AgentNineCandidate.powered_source_family_conclusion_via_primitive_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PrimitiveAdapter EXIT=0
+KERNEL_CLEAN_REPLAY_EXIT=0
